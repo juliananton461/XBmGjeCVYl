@@ -1,0 +1,13 @@
+```python
+import random
+
+fruits = ['apple', 'banana', 'orange', 'kiwi', 'pineapple']
+random_fruit = random.choice(fruits)
+
+if random_fruit == 'apple':
+    print("It's a red fruit")
+elif random_fruit == 'banana':
+    print("It's a yellow fruit")
+else:
+    print("It's a tropical fruit")
+```
